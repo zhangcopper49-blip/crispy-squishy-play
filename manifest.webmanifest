@@ -1,0 +1,25 @@
+{
+  "name": "咔嚓！脆皮捏捏 · Crispy Squishy",
+  "short_name": "脆皮捏捏",
+  "description": "2.5D 高拟物慢节奏脆皮解压工坊 · 破壳 · 剥皮 · 粘弹性记忆棉揉捏爆浆与离线立体声 ASMR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f0e8",
+  "theme_color": "#f5f0e8",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
